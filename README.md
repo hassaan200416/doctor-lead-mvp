@@ -131,7 +131,7 @@ frontend/
 1. **Clone repository**
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/hassaan200416/doctor-lead-mvp.git
 cd doctor-lead-mvp/backend
 ```
 
