@@ -293,9 +293,8 @@ This ensures consistent pagination across API and UI.
 - No user roles or per-user permissions.
 - No server-side sorting of results (filters and search only).
 - No create/update/delete flows in the UI (read-only for now).
-- Not deployed to a production environment; configuration assumes local development.
+- Designed for local development.
 
 ### Conclusion
 
 This project demonstrates a local full-stack prototype workflow including data ingestion from NPPES, backend API design with filtering/pagination/export, API key authentication, and a React/TypeScript frontend that consumes the API. The codebase follows clear separation of concerns between models, schemas, services, routes, and UI components, making it a solid foundation for further extension into a production-grade healthcare lead management tool.
-
