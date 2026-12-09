@@ -1,6 +1,6 @@
 ## Healthcare Lead Management System
 
-This project is a full stack healthcare lead management system built using FastAPI and React. It ingests NPPES physician data, stores it in a PostgreSQL database, and exposes a secure API for querying leads. The frontend provides a usable internal tool for filtering, searching, paginating, and exporting healthcare leads.
+This project is a full stack healthcare lead management system built using FastAPI and React. It ingests NPPES physician data, stores it in a PostgreSQL database, and exposes an API with API-key authentication for querying leads. The frontend provides a usable internal tool for filtering, searching, paginating, and exporting healthcare leads.
 
 ### Features
 
@@ -297,5 +297,5 @@ This ensures consistent pagination across API and UI.
 
 ### Conclusion
 
-This project demonstrates a complete full stack workflow including data ingestion from NPPES, backend API design with filtering/pagination/export, API key authentication, and a React/TypeScript frontend that consumes the API. The codebase follows clear separation of concerns between models, schemas, services, routes, and UI components, making it a solid foundation for further extension into a production-grade healthcare lead management tool.
+This project demonstrates a local full-stack prototype workflow including data ingestion from NPPES, backend API design with filtering/pagination/export, API key authentication, and a React/TypeScript frontend that consumes the API. The codebase follows clear separation of concerns between models, schemas, services, routes, and UI components, making it a solid foundation for further extension into a production-grade healthcare lead management tool.
 
